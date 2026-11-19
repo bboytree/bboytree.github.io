@@ -1,3 +1,39 @@
+/* =========================
+   Typography
+   Centralised font sizes. Change these values to update text across the site.
+   ========================= */
+:root {
+  /* Base sizes */
+  --font-size-base: 1rem;
+  --font-size-body: 0.97rem;
+
+  /* Page and navigation */
+  --font-size-navigation: var(--font-size-base);
+  --font-size-page-title: 2rem;
+  --font-size-page-title-mobile: 1.6rem;
+
+  /* General supporting text */
+  --font-size-footer: 0.95rem;
+  --font-size-intro: var(--font-size-body);
+  --font-size-notes: var(--font-size-body);
+  --font-size-form-message: var(--font-size-body);
+
+  /* Gallery and photo details */
+  --font-size-gallery-intro: var(--font-size-body);
+  --font-size-gallery-caption: 0.963rem;
+  --font-size-image-meta: var(--font-size-gallery-caption);
+
+  /* Smaller interface text */
+  --font-size-pagination: 0.76rem;
+  --font-size-table: 0.96rem;
+  --font-size-mailing-input: var(--font-size-base);
+  --font-size-mailing-button: 0.87rem;
+
+  /* Relative sizes: these scale with the text they sit within */
+  --font-size-year: 0.96em;
+  --font-size-day: 0.97em;
+}
+
 /* Smooths jumps when linking to an anchor on the same page. */
 html {
   scroll-behavior: smooth;
@@ -35,7 +71,7 @@ body {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
-  font-size: 1rem;
+  font-size: var(--font-size-navigation);
   text-decoration-color: rgba(34, 34, 34, 0.75);
 }
 
@@ -62,7 +98,7 @@ body {
 
 /* Main heading on each page. */
 .page-title {
-  font-size: 2rem;
+  font-size: var(--font-size-page-title);
   margin-bottom: 10px;
   font-weight: 600;
 }
@@ -70,7 +106,7 @@ body {
 /* Introductory text blocks on the about and photos pages. */
 .intro p {
   margin-bottom: 12px;
-  font-size: 0.97rem;
+  font-size: var(--font-size-intro);
 }
 
 /* Wrapper for large standalone images on the about and detail pages. */
@@ -94,7 +130,7 @@ footer {
   text-align: center;
   margin-top: 50px;
   padding: 20px;
-  font-size: 0.95rem;
+  font-size: var(--font-size-footer);
   color: #888;
 }
 
@@ -104,7 +140,7 @@ footer {
 
 /* Short intro sentence above the gallery grid. */
 .photosintro {
-  font-size: 0.97rem;
+  font-size: var(--font-size-gallery-intro);
 }
 
 /* Two-column photo grid. The row gap comes from --gallery-row-gap on .container. */
@@ -163,7 +199,7 @@ footer {
   text-align: left;
   font-style: italic;
   margin-top: 8px;
-  font-size: 0.963rem;
+  font-size: var(--font-size-gallery-caption);
   color: #444;
   padding-left: 8px;
 
@@ -210,7 +246,7 @@ footer {
   border-top: var(--pagination-line-thickness) solid var(--pagination-line);
   border-bottom: var(--pagination-line-thickness) solid var(--pagination-line);
   color: var(--pagination-text);
-  font-size: 0.76rem;
+  font-size: var(--font-size-pagination);
   line-height: 1;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -267,7 +303,7 @@ footer {
 .notes {
   text-align: left;
   position: relative;
-  font-size: 0.97rem;
+  font-size: var(--font-size-notes);
   top: 12px;
 }
 
@@ -281,7 +317,7 @@ footer {
   margin-top: 0;
   padding: 8px 8px;
 
-  font-size: 0.963rem;
+  font-size: var(--font-size-image-meta);
   background-color: #f7f1e6;
 }
 
@@ -308,7 +344,7 @@ footer {
 
 /* Slightly reduces the year so dates have a softer visual hierarchy. */
 .year {
-  font-size: 0.96em;
+  font-size: var(--font-size-year);
 }
 
 .spaced-digits {
@@ -320,7 +356,7 @@ footer {
 .day {
   color: #e17be8;
   font-weight: 500;
-  font-size: 0.97em;
+  font-size: var(--font-size-day);
 }
 
 /* Special-case weight for the Eternal notes heading. */
@@ -333,7 +369,7 @@ table {
   width: auto;
   border-collapse: collapse;
   margin-top: 10px;
-  font-size: 0.96rem;
+  font-size: var(--font-size-table);
 }
 
 /* Default spacing inside table cells. */
@@ -438,7 +474,7 @@ video {
   padding: 7px 12px;
 
   font-family: 'Lora', serif;
-  font-size: 16px;
+  font-size: var(--font-size-mailing-input);
 
   color: #222;
   background-color: transparent;
@@ -467,7 +503,7 @@ video {
   padding: 7px 24px;
 
   font-family: 'Lora', serif;
-  font-size: 0.87rem;
+  font-size: var(--font-size-mailing-button);
   line-height: 1;
   font-weight: 500;
   letter-spacing: 0.12em;
@@ -492,7 +528,7 @@ video {
 .form-message {
   margin-top: 14px;
 
-  font-size: 0.97rem;;
+  font-size: var(--font-size-form-message);
   color: rgba(34, 34, 34, 0.9);
 
   min-height: 20px;
@@ -595,7 +631,7 @@ video {
 /* Smaller title size on phone-width screens. */
 @media (max-width: 600px) {
   .page-title {
-    font-size: 1.6rem;
+    font-size: var(--font-size-page-title-mobile);
   }
 }
 
