@@ -1,7 +1,8 @@
 {
   "per_page": 6,
-  "seen": ["DSC_0533.JPG", "alien.jpg", "eternal.JPG", "folly_folly.JPG", "folly_folly.jpg", "folly_folly_2.jpg", "goodnight.JPG", "lines_and_shapes.jpg", "post_lunch.JPG", "rising_sun.JPG", "rising_sun_3.JPG", "soft_strokes.JPG", "soul_piercing.JPG", "step_by_step.jpg", "tigerfly.JPG", "woodland_standoff.JPG"],
+  "seen": ["DSC_0324.JPG", "DSC_0532.JPG", "DSC_0533.JPG", "DSC_0533_2.JPG", "DSC_0534.JPG", "DSC_0534_2.JPG", "alien.jpg", "eternal.JPG", "folly_folly.JPG", "folly_folly.jpg", "folly_folly_2.jpg", "goodnight.JPG", "lines_and_shapes.jpg", "placeholder.jpg", "post_lunch.JPG", "rising_sun.JPG", "rising_sun_3.JPG", "soft_strokes.JPG", "soul_piercing.JPG", "step_by_step.jpg", "tigerfly.JPG", "wobbly_rings.jpg", "woodland_standoff.JPG"],
   "photos": [
+    {"page": "photos/wobbly_rings.html", "img": "photos/placeholder.jpg", "alt": "Wobbly Rings photo", "caption": "Wobbly Rings"},
     {"hidden": true, "page": "photos/dsc_0533.html", "img": "photos/DSC_0533.JPG", "alt": "Dsc 0533 photo", "caption": "Dsc 0533"},
     {"hidden": true, "page": "photos/alien.html", "img": "photos/alien.jpg", "alt": "Alien photo", "caption": "Alien"},
     {"page": "photos/step_by_step.html", "img": "photos/step_by_step.jpg", "alt": "Step By Step photo", "caption": "Step By Step"},
