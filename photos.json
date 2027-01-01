@@ -3,7 +3,7 @@
   "seen": ["DSC_0533_5_copy.JPG", "alien.jpg", "eternal.JPG", "folly_folly.JPG", "folly_folly.jpg", "folly_folly_2.jpg", "goodnight.JPG", "lavender_mirror.jpg", "lines_and_shapes.jpg", "placeholder.jpg", "post_lunch.JPG", "rising_sun.JPG", "rising_sun_3.JPG", "soft_strokes.JPG", "soul_piercing.JPG", "step_by_step.jpg", "tigerfly.JPG", "wobbly_rings.jpg", "woodland_standoff.JPG"],
   "photos": [
     {"page": "photos/wobbly_rings.html", "img": "photos/placeholder.jpg", "alt": "Wobbly Rings photo", "caption": "Wobbly Rings"},
-    {"page": "photos/lavender_mirror.html", "img": "photos/lavender_mirror.jpg", "alt": "Lavender Mirror photo", "caption": "Lavender Mirror"},
+    {"page": "photos/lavender_mirror.html", "img": "photos/thumbnails/lavender_mirror.jpg", "alt": "Lavender Mirror photo", "caption": "Lavender Mirror"},
     {"hidden": "true", "page": "photos/alien.html", "img": "photos/alien.jpg", "alt": "Alien photo", "caption": "Alien"},
     {"page": "photos/step_by_step.html", "img": "photos/step_by_step.jpg", "alt": "Step By Step photo", "caption": "Step By Step"},
     {"page": "photos/folly_folly.html", "img": "photos/thumbnails/folly_folly.jpg", "alt": "Folly Folly photo", "caption": "Folly Folly"},
